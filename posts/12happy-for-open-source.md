@@ -16,15 +16,15 @@ link: "https://www.12hpy.com/open-source"
 evidence_urls:
 - "https://www.12hpy.com/open-source"
 - "https://www.12hpy.com/pricing"
-description: "12happy gives eligible open source projects its Pro uptime monitoring plan at no cost for 12 months, renewed each year while the project is active. It covers 20 monitors and up to 3 status pages."
+description: "12happy gives eligible open source projects an OSS uptime monitoring package at no cost for 12 months, renewed each year while the project is active. It covers 20 monitors and up to 3 status pages."
 organization: "Corporation"
 monetization: "In-kind uptime monitoring and status pages funded by 12happy"
 technology: "Closed source"
 open_source_status: "Closed source platform supporting open source projects"
 status: "Live"
-activity_text: "The program page was last updated on 25 December 2026."
+verified: false
 fee: "Free for approved projects"
-fee_text: "The Pro plan at no cost for 12 months, renewed each year while the project is active. SMS alerts and visual monitors are not included."
+fee_text: "The OSS monitoring package at no cost for 12 months, renewed each year while the project is active. SMS alerts and visual monitors are not included."
 best_for:
   goals: ["cover-costs"]
   project_types: ["library", "tool", "application", "infrastructure"]
@@ -34,7 +34,7 @@ best_for:
 finder_pitch: "Uptime monitoring and status pages for a project's own site, docs, registry, demo or API, at no cost for a year at a time. Projects that sell their own paid or hosted plan do not qualify."
 ---
 
-12happy provides its Pro uptime monitoring plan at no cost to eligible open source projects, so maintainers can watch the project's own services and publish a status page.<!--more-->
+12happy provides an OSS uptime monitoring package at no cost to eligible open source projects, so maintainers can watch the project's own services and publish a status page.<!--more-->
 
 **What is included.** Approved projects get 20 monitors checked as often as every 60 seconds, up to 3 status pages on the project's own domain, and every alert channel except SMS. Visual monitors are not included. The plan runs for 12 months and is renewed each year while the project is active.
 
@@ -42,6 +42,6 @@ finder_pitch: "Uptime monitoring and status pages for a project's own site, docs
 
 **Application.** Create a free account, then email support@12hpy.com with the repository link, the account's email address, what you want to watch and one line about the project. The program page says replies come within 2 working days and that nothing is required in return.
 
-**Limits.** This is a product offer, not cash funding. The account goes back to the regular free plan if the project is no longer active, if the account is unused for 90 days, or if the monitors watch hosts that are not the project's.
+**Limits.** This is a product offer, not cash funding. The account goes back to the regular free plan if the project is no longer active, if no one signs in and no check runs for 90 days, or if the monitors watch hosts that are not the project's.
 
 See the [program page](https://www.12hpy.com/open-source) and [plans and pricing](https://www.12hpy.com/pricing).
