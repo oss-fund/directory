@@ -10,31 +10,26 @@ tags:
 draft: false
 images:
 - /images/dev-protocol.png
-lastmod: 2025-04-13T08:20:00+02:00
-link: "https://www.devprotocol.xyz/"
+lastmod: 2026-12-31T00:00:00+00:00
+verified: false
 evidence_urls:
 - "https://www.devprotocol.xyz/"
-- "https://builders.devprotocol.xyz/"
-- "https://onboarding-sponsors.devprotocol.xyz/"
-- "https://medium.com/devprtcl/dev-protocol-on-polygon-is-launched-f63ea1273edb"
-description: "Dev Protocol is a decentralized protocol for funding creators and communities through token-based support and incentive mechanisms."
+- "https://github.com/dev-protocol"
+- "https://clubs.place/"
+description: "Dev Protocol is retained as a historical funding record. Its former official website no longer resolves; continued operation and a formal shutdown date are unconfirmed."
 organization: "Corporation"
-monetization: "Staking tokens to support projects and earn rewards"
+monetization: "Historically, token staking to support projects and earn rewards"
 technology: "Open-source blockchain protocol"
 open_source_status: "Open source protocol"
-status: "Live"
-activity: 1500
-activity_text: "Public ecosystem materials describe token-based support and onboarding programs across more than 1,500 projects and creator initiatives."
+status: "Discontinued"
+status_reason: "Deprecated in this directory after the former official website failed DNS checks on 31 December 2026. Continued operation and a formal shutdown date are unconfirmed; this is not an active funding recommendation."
+activity: -1
+activity_text: "Former official website unavailable as of 31 December 2026; current funding activity is unconfirmed."
 payment_services: "Token"
-fee: "1%"
-fee_text: "Support and sponsorship flows rely on token and network transaction fees rather than a conventional platform fee."
-best_for:
-  goals: ["cover-costs", "part-time"]
-  project_types: ["library", "tool", "application", "infrastructure", "docs"]
-  community_size: ["established", "large"]
-  team: ["solo", "small-team"]
-  effort: ["some", "significant"]
-finder_pitch: "Lets supporters stake tokens behind creators and projects. Best for communities comfortable with crypto incentives and ongoing supporter engagement."
+fee: "Historical / unconfirmed"
+fee_text: "Historical token and network fees are not a verified current fee schedule."
 ---
 
-Dev Protocol is a decentralized protocol for funding creators, communities, and open projects through staking, sponsorship, and other token-based incentive models. The project has broadened beyond pure OSS funding, but it is still relevant as a live example of blockchain-native sustainability infrastructure.<!--more-->
+Dev Protocol is retained for historical reference and is no longer listed as an active funding option. On 31 December 2026, DNS checks failed for both `www.devprotocol.xyz` and `devprotocol.xyz`, including the directory's former official website link. Continued operation and a formal shutdown date remain unconfirmed.<!--more-->
+
+The [project's GitHub organization](https://github.com/dev-protocol) describes its historical role as a decentralized protocol for supporting creators and open projects through token-based incentives. Its related [Clubs website](https://clubs.place/) now describes a service renewal focused on human and AI organizations rather than the former funding offer. These sources do not establish that the original funding service remains available.
